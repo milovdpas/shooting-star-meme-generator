@@ -46,8 +46,6 @@ export default defineConfig(({ mode }) => {
             },
         },
         define: {
-            __VUE_I18N_FULL_INSTALL__: true,
-            __VUE_I18N_LEGACY_API__: false,
             'process.env': {}, // Ensure that process.env is not undefined to avoid errors in some packages
         },
     };
